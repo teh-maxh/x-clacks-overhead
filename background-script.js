@@ -110,7 +110,8 @@ function updateActiveTab(tabs) {
 
 function setGNU(e) {
   for (var header of e.responseHeaders) {
-    if (header.name.toLowerCase() == "x-clacks-overhead") {
+    if (header.name.toLowerCase() == "x-clacks-overhead" ||
+    	header.name.toLowerCase() == "clacks-overhead") {
 	  if (pages.indexOf(e.url) == -1) {
 		pages.push(e.url);
 		clacks.push("+"+header.value);
